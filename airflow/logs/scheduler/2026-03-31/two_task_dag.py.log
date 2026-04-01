@@ -1,0 +1,11 @@
+[2026-03-31T06:35:41.192+0000] {processor.py:157} INFO - Started process (PID=9115) to work on /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/two_task_dag.py
+[2026-03-31T06:35:41.192+0000] {processor.py:826} INFO - Processing file /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/two_task_dag.py for tasks to queue
+[2026-03-31T06:35:41.193+0000] {logging_mixin.py:150} INFO - [2026-03-31T06:35:41.193+0000] {dagbag.py:541} INFO - Filling up the DagBag from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/two_task_dag.py
+[2026-03-31T06:35:41.365+0000] {processor.py:836} INFO - DAG(s) dict_keys(['two_task_dag']) retrieved from /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/two_task_dag.py
+[2026-03-31T06:35:41.517+0000] {logging_mixin.py:150} INFO - [2026-03-31T06:35:41.516+0000] {manager.py:504} INFO - Created Permission View: can edit on DAG:two_task_dag
+[2026-03-31T06:35:41.526+0000] {logging_mixin.py:150} INFO - [2026-03-31T06:35:41.525+0000] {manager.py:504} INFO - Created Permission View: can delete on DAG:two_task_dag
+[2026-03-31T06:35:41.534+0000] {logging_mixin.py:150} INFO - [2026-03-31T06:35:41.534+0000] {manager.py:504} INFO - Created Permission View: can read on DAG:two_task_dag
+[2026-03-31T06:35:41.542+0000] {logging_mixin.py:150} INFO - [2026-03-31T06:35:41.542+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2026-03-31T06:35:41.548+0000] {logging_mixin.py:150} INFO - [2026-03-31T06:35:41.548+0000] {dag.py:2763} INFO - Creating ORM DAG for two_task_dag
+[2026-03-31T06:35:41.554+0000] {logging_mixin.py:150} INFO - [2026-03-31T06:35:41.554+0000] {dag.py:3504} INFO - Setting next_dagrun for two_task_dag to 2024-06-01T00:00:00+00:00, run_after=2024-06-02T00:00:00+00:00
+[2026-03-31T06:35:41.569+0000] {processor.py:179} INFO - Processing /workspaces/hands-on-introduction-data-engineering-4395021/airflow/dags/two_task_dag.py took 0.379 seconds

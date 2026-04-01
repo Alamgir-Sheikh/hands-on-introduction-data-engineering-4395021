@@ -1,0 +1,28 @@
+[2026-03-31T04:59:24.995+0000] {processor.py:157} INFO - Started process (PID=16918) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_labels.py
+[2026-03-31T04:59:24.995+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_labels.py for tasks to queue
+[2026-03-31T04:59:24.996+0000] {logging_mixin.py:150} INFO - [2026-03-31T04:59:24.996+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_labels.py
+[2026-03-31T04:59:25.002+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_branch_labels']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_labels.py
+[2026-03-31T04:59:25.015+0000] {logging_mixin.py:150} INFO - [2026-03-31T04:59:25.015+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2026-03-31T04:59:25.030+0000] {logging_mixin.py:150} INFO - [2026-03-31T04:59:25.030+0000] {dag.py:3504} INFO - Setting next_dagrun for example_branch_labels to 2026-03-30T00:00:00+00:00, run_after=2026-03-31T00:00:00+00:00
+[2026-03-31T04:59:25.045+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_labels.py took 0.053 seconds
+[2026-03-31T05:00:10.370+0000] {processor.py:157} INFO - Started process (PID=17435) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_labels.py
+[2026-03-31T05:00:10.371+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_labels.py for tasks to queue
+[2026-03-31T05:00:10.371+0000] {logging_mixin.py:150} INFO - [2026-03-31T05:00:10.371+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_labels.py
+[2026-03-31T05:00:10.377+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_branch_labels']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_labels.py
+[2026-03-31T05:00:10.390+0000] {logging_mixin.py:150} INFO - [2026-03-31T05:00:10.390+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2026-03-31T05:00:10.406+0000] {logging_mixin.py:150} INFO - [2026-03-31T05:00:10.406+0000] {dag.py:3504} INFO - Setting next_dagrun for example_branch_labels to 2026-03-30T00:00:00+00:00, run_after=2026-03-31T00:00:00+00:00
+[2026-03-31T05:00:10.422+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_labels.py took 0.054 seconds
+[2026-03-31T05:00:54.370+0000] {processor.py:157} INFO - Started process (PID=17896) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_labels.py
+[2026-03-31T05:00:54.371+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_labels.py for tasks to queue
+[2026-03-31T05:00:54.371+0000] {logging_mixin.py:150} INFO - [2026-03-31T05:00:54.371+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_labels.py
+[2026-03-31T05:00:54.377+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_branch_labels']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_labels.py
+[2026-03-31T05:00:54.390+0000] {logging_mixin.py:150} INFO - [2026-03-31T05:00:54.389+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2026-03-31T05:00:54.405+0000] {logging_mixin.py:150} INFO - [2026-03-31T05:00:54.405+0000] {dag.py:3504} INFO - Setting next_dagrun for example_branch_labels to 2026-03-30T00:00:00+00:00, run_after=2026-03-31T00:00:00+00:00
+[2026-03-31T05:00:54.423+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_labels.py took 0.055 seconds
+[2026-03-31T05:01:44.227+0000] {processor.py:157} INFO - Started process (PID=18333) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_labels.py
+[2026-03-31T05:01:44.227+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_labels.py for tasks to queue
+[2026-03-31T05:01:44.228+0000] {logging_mixin.py:150} INFO - [2026-03-31T05:01:44.228+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_labels.py
+[2026-03-31T05:01:44.234+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_branch_labels']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_labels.py
+[2026-03-31T05:01:44.247+0000] {logging_mixin.py:150} INFO - [2026-03-31T05:01:44.246+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2026-03-31T05:01:44.261+0000] {logging_mixin.py:150} INFO - [2026-03-31T05:01:44.261+0000] {dag.py:3504} INFO - Setting next_dagrun for example_branch_labels to 2026-03-30T00:00:00+00:00, run_after=2026-03-31T00:00:00+00:00
+[2026-03-31T05:01:44.277+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_branch_labels.py took 0.052 seconds

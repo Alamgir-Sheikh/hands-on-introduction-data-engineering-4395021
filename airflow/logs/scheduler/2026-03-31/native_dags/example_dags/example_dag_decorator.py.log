@@ -1,0 +1,35 @@
+[2026-03-31T04:59:17.557+0000] {processor.py:157} INFO - Started process (PID=16851) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-03-31T04:59:17.558+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-03-31T04:59:17.558+0000] {logging_mixin.py:150} INFO - [2026-03-31T04:59:17.558+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-03-31T04:59:17.567+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_dag_decorator']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-03-31T04:59:17.647+0000] {logging_mixin.py:150} INFO - [2026-03-31T04:59:17.647+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2026-03-31T04:59:17.660+0000] {logging_mixin.py:150} INFO - [2026-03-31T04:59:17.660+0000] {dag.py:3504} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-03-31T04:59:17.677+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dag_decorator.py took 0.122 seconds
+[2026-03-31T05:00:02.862+0000] {processor.py:157} INFO - Started process (PID=17345) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-03-31T05:00:02.863+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-03-31T05:00:02.864+0000] {logging_mixin.py:150} INFO - [2026-03-31T05:00:02.864+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-03-31T05:00:02.874+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_dag_decorator']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-03-31T05:00:02.949+0000] {logging_mixin.py:150} INFO - [2026-03-31T05:00:02.949+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2026-03-31T05:00:02.963+0000] {logging_mixin.py:150} INFO - [2026-03-31T05:00:02.962+0000] {dag.py:3504} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-03-31T05:00:02.978+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dag_decorator.py took 0.119 seconds
+[2026-03-31T05:00:47.497+0000] {processor.py:157} INFO - Started process (PID=17792) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-03-31T05:00:47.498+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-03-31T05:00:47.499+0000] {logging_mixin.py:150} INFO - [2026-03-31T05:00:47.498+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-03-31T05:00:47.511+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_dag_decorator']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-03-31T05:00:47.594+0000] {logging_mixin.py:150} INFO - [2026-03-31T05:00:47.594+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2026-03-31T05:00:47.606+0000] {logging_mixin.py:150} INFO - [2026-03-31T05:00:47.606+0000] {dag.py:3504} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-03-31T05:00:47.623+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dag_decorator.py took 0.129 seconds
+[2026-03-31T05:01:33.563+0000] {processor.py:157} INFO - Started process (PID=18264) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-03-31T05:01:33.563+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-03-31T05:01:33.564+0000] {logging_mixin.py:150} INFO - [2026-03-31T05:01:33.564+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-03-31T05:01:33.573+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_dag_decorator']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-03-31T05:01:33.650+0000] {logging_mixin.py:150} INFO - [2026-03-31T05:01:33.649+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2026-03-31T05:01:33.663+0000] {logging_mixin.py:150} INFO - [2026-03-31T05:01:33.662+0000] {dag.py:3504} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-03-31T05:01:33.678+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dag_decorator.py took 0.118 seconds
+[2026-03-31T05:02:21.159+0000] {processor.py:157} INFO - Started process (PID=18638) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-03-31T05:02:21.159+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-03-31T05:02:21.160+0000] {logging_mixin.py:150} INFO - [2026-03-31T05:02:21.160+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-03-31T05:02:21.169+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_dag_decorator']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-03-31T05:02:21.271+0000] {logging_mixin.py:150} INFO - [2026-03-31T05:02:21.271+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2026-03-31T05:02:21.290+0000] {logging_mixin.py:150} INFO - [2026-03-31T05:02:21.290+0000] {dag.py:3504} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-03-31T05:02:21.310+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dag_decorator.py took 0.153 seconds
